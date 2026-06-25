@@ -77,3 +77,4 @@ GraphQL is available at `/graphql` when enabled in configuration. REST demo endp
 - Approval workflows are represented through statuses and role-scoped action buttons.
 - Payroll includes India/US-ready component grouping; current seeded numbers use INR.
 - The backend boilerplate keeps PostgreSQL and GraphQL infrastructure intact, with additional HRMS endpoints for demo integration.
+# Workflow
